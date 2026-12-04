@@ -1,0 +1,10 @@
+Jdbc- 
+    jdbc is an java API used to connect java application with database and execute sql queries.
+
+
+    Steps-
+    1.
+    2.load or register the driver
+    3.esablish connection
+    4.create statement
+    5.execute query

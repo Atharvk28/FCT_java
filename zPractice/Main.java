@@ -1,22 +1,28 @@
-package zPractice;
+import java.io.BufferedReader;
+import java.io.File;
+import java.io.FileReader;
 
 public class Main {
+  // it is an old method as compared to others.
   public static void main(String[] args) {
-   
-  }
-   public int stockUp(int[] budget, int[] cost1, int[] cost2) {
-    int days = 0;
+    File f = new File("filereading.txt");
+    BufferedReader bf = null;
 
-      for(int i = 0; i < budget.length; i++){
-        
-        days = cost1[i] / budget[i] ;
+    try {
+      FileReader fr = new FileReader(f);
+      bf = new BufferedReader(fr);
 
-        
-      
+      String str = bf.readLine();
+
+      while (f != null) {
+        System.out.print(f);
+        str = bf.readLine();
       }
-    
-        // code here
-        return 0;
+
+    } catch (Exception e) {
+      System.out.println(e.getMessage());
     }
-  
+
+  }
+
 }

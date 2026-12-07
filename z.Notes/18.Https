@@ -1,0 +1,26 @@
+flow of client request
+
+client -> HTTP req. -> Web server (Tom cat) -> database
+        <- HTTP Response <-   data 
+
+-database is used to store the precise data.
+-http and https are protocoles used for the communication.
+-
+
+about cookies and sessions- 
+
+          cookies - it is small data stored in a browser with a limited size of  approx 4kb
+          stored on the client(browser) so never put your senesitive data like password in it.
+
+          session- session data is stored on server.server creates an http session per user.and give 
+          browser a session id.
+
+Layers of Web application - 
+
+1.presentation layer 
+2.business or service layer(logic)
+3.data access layer (request)
+4.database layer 
+
+
+

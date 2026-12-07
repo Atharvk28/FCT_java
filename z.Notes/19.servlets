@@ -1,0 +1,8 @@
+Servlet - it is a java class that runs inside a web container(Tom cat like server) and handles HTTP request and generate responses.
+
+why we use Servlet - 
+
+1.to handle client request
+2.to proccess the request
+3. to generate dynamic response
+ 

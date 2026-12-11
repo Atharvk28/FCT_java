@@ -1,0 +1,41 @@
+Servlet life cycle- 
+
+ 1.Load the servlet - it loads the it in apache tomcat and then in memory
+ 2.Create instance object - object creation 
+ 3.Initalization of servlet - execute init() method
+ 4.Execute servlet - execute service() method
+ 5.Destroy servlet - destroy() method execute
+
+
+ # init() method - 
+Initalization of Servlet
+this method execute only once in life time of servlet
+
+# service() method - 
+it uses to process the each request that our servlet receives 
+this method get execute for each and every request
+it will multiple times
+
+# destroy() method - 
+it execute oonly once to close the connection and servlet object
+it will execute only onces in life time of servlet
+
+
+HTTP servlet request - 
+it is an interface that represent client HTTP request
+the container creates the object and pass to doget() or dopost() 
+it is used to read data coming from the client
+
+methods- 
+get parameter value
+get() method
+
+
+HTTP servlet response - 
+an inteface that represent the HTTP response send back to the client 
+it is used to write the output
+
+methods -
+setStatus()
+service() 
+getContentType

@@ -1,0 +1,13 @@
+Servlet collabration-
+              -Servlet collabration means multiple servlet communicating or sharing data to fullfill one client request.
+
+types 
+1.request dispatcher- forword() , include()
+2.send redirect- 
+
+request dispatcher is an interface in servlet API. that allows one servlet to transfer a request to another servlet / server side resource.
+it provides two important methods-
+    1.forword()- it transefer the request from one servlet to another servlet.
+    2.include()- it includes the output of another servlet of resource.
+
+

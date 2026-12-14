@@ -1,0 +1,16 @@
+Q1. Servlet is a java server side component that handles the request and generates the responses.
+
+Q2. the init() method and destroy() method will only once in his life.
+
+Q3. GenericServlet is mostly used for the non-http applications and httpServlet is mostly used for web applications. 
+for vastraCraft we will choose httpServlet because it is http friendly and have dispatched doGet and doPost methods.
+
+Q4. when the browser sends the GET request the container call the service method and  httpServlet dispatches the request to the doGet method and the doGet creates the response as soon as the servlet is taken out of service method container call the destroy method.
+
+Q5. yes, tomcat creates two instances and handles it seperately. and for instance variable it creates the two seperate copies of variables.
+
+Q6. loadOnStartup is used to initialize the servlet it is written in @WebServlet annotation. if the loadOnStartup is non-negative then it is initialized during the application startup. and if the value is negative like (-1 is default) then the initialization will become lazily.
+
+Q7. we should import jakarta.servlet.http.httpServlet because it is improved package and tomcat uses the jakarta servlet.
+
+Q8. @WebServlet is the annotation which is written at the top of servlet class it is simple method of mapping. where web.xml is the file used for mapping which is present inside the web-inf folder it is best for centralized mapping(configuration).

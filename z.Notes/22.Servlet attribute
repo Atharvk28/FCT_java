@@ -1,0 +1,11 @@
+Scopes in Servlet-
+               - it define the visibility and life time of attribute with in web application 
+
+types of Scopes-
+1.request Scopes - 
+                it is used to store data  i.e. available only during single http request.
+2.session Scope -
+                it is used to store data i.e. available across multiple request belonging to the same user session.
+3.application Scope- 
+                it is used to store data which is accessible to all users and servlets within same application context.
+4.           
